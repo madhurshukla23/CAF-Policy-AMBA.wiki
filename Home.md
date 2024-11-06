@@ -2,8 +2,8 @@
 
 This IP Leverages using Azure CAF to deploy all recommended policies for Azure Cloud Governance and Azure Monitoring Baseline Alerts. 
 
-AMBA : https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz/Monitoring-and-Alerting/
-Policies: https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies
+AMBA : [Azure Baseline Alerts](https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz/Monitoring-and-Alerting/)
+Policies: [Azure Caf Policies ](https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies)
 
 **Required Inputs: **
 
