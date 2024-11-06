@@ -5,7 +5,6 @@ This IP Leverages using Azure CAF to deploy all recommended policies for Azure C
 AMBA : [Azure Baseline Alerts](https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz/Monitoring-and-Alerting/)
 Policies: [Azure Caf Policies ](https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies)
 
-To create a wiki page on implementing Azure baseline alerts and policies, you can follow these steps:
 
 ### 1. **Azure Monitor Baseline Alerts**
    - Baseline alerts monitor critical aspects of Azure resources, aligning with best practices.
