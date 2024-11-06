@@ -1,9 +1,11 @@
-Welcome to the CAF-Policy-AMBA wiki!
+**Welcome to the CAF-Policy-AMBA wiki!**
 
 This IP Leverages using Azure CAF to deploy all recommended policies for Azure Cloud Governance and Azure Monitoring Baseline Alerts. 
 
 AMBA : https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz/Monitoring-and-Alerting/
 Policies: https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies
+
+**Required Inputs: **
 
 Change the value of ALZMonitorResourceGroupName to the name of the resource group where the activity logs, resource health alerts, actions groups and alert processing rules will be deployed in.
 
