@@ -1,6 +1,7 @@
 **Welcome to the CAF-Policy-AMBA wiki!**
 
-This IP Leverages using Azure CAF to deploy all recommended policies for Azure Cloud Governance and Azure Monitoring Baseline Alerts. 
+This IP Leverages using Azure CAF to deploy all recommended policies for Azure Cloud Governance and Azure Monitoring Baseline Alerts. The code can be used as standalone utility to deploy just policy and alerts. And can be implemented on custom landing zone implementation. 
+
 
 AMBA : [Azure Baseline Alerts](https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz/Monitoring-and-Alerting/)
 Policies: [Azure Caf Policies ](https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies)
